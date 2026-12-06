@@ -1,24 +1,25 @@
 {
- "checked_at": "2026-12-06 05:19",
+ "checked_at": "2026-12-06 14:47",
  "sites": [
   {
    "domain": "empathycenter.ru",
    "status": 200,
-   "ms": 2133,
+   "ms": 2076,
    "error": null,
    "ssl": {
     "until": "2027-01-10",
     "issuer": "GlobalSign nv-sa"
    },
    "domain_reg": {
-    "paid_till": null,
-    "error": "[Errno 101] Network is unreachable"
+    "paid_till": "2027-10-08",
+    "registrar": "REGRU-RU",
+    "free_date": "2027-11-08"
    }
   },
   {
    "domain": "psychiatrist-online.ru",
    "status": 200,
-   "ms": 1943,
+   "ms": 2006,
    "error": null,
    "ssl": {
     "until": "2027-01-27",
@@ -33,15 +34,16 @@
   {
    "domain": "empathy-center.ru",
    "status": 200,
-   "ms": 2262,
+   "ms": 2074,
    "error": null,
    "ssl": {
     "until": "2027-01-30",
     "issuer": "Let's Encrypt"
    },
    "domain_reg": {
-    "paid_till": null,
-    "error": "[Errno 101] Network is unreachable"
+    "paid_till": "2027-09-12",
+    "registrar": "REGRU-RU",
+    "free_date": "2027-10-13"
    }
   }
  ],
@@ -49,22 +51,22 @@
   {
    "path": "/",
    "status": 200,
-   "ms": 1685
+   "ms": 1654
   },
   {
    "path": "/staff/psychiatrists/",
    "status": 200,
-   "ms": 1621
+   "ms": 1662
   },
   {
    "path": "/price/",
    "status": 200,
-   "ms": 1535
+   "ms": 1616
   },
   {
    "path": "/contacts/",
    "status": 200,
-   "ms": 1482
+   "ms": 1567
   }
  ],
  "redirects": [
