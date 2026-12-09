@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-08 21:14",
+ "checked_at": "2026-12-09 06:45",
  "sites": [
   {
    "domain": "empathycenter.ru",
    "status": 200,
-   "ms": 1682,
+   "ms": 1981,
    "error": null,
    "ssl": {
     "until": "2027-01-10",
@@ -19,7 +19,7 @@
   {
    "domain": "psychiatrist-online.ru",
    "status": 200,
-   "ms": 1283,
+   "ms": 1674,
    "error": null,
    "ssl": {
     "until": "2027-01-27",
@@ -34,7 +34,7 @@
   {
    "domain": "empathy-center.ru",
    "status": 200,
-   "ms": 1871,
+   "ms": 1765,
    "error": null,
    "ssl": {
     "until": "2027-01-30",
@@ -51,22 +51,22 @@
   {
    "path": "/",
    "status": 200,
-   "ms": 1649
+   "ms": 1919
   },
   {
    "path": "/staff/psychiatrists/",
    "status": 200,
-   "ms": 1675
+   "ms": 1894
   },
   {
    "path": "/price/",
    "status": 200,
-   "ms": 1163
+   "ms": 1687
   },
   {
    "path": "/contacts/",
    "status": 200,
-   "ms": 1092
+   "ms": 1231
   }
  ],
  "redirects": [
