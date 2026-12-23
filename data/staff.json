@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23 16:40",
+ "checked_at": "2026-12-23 23:38",
  "main": [
   {
    "name": "Абашкина Анастасия Юрьевна",
@@ -38,6 +38,13 @@
   },
   {
    "name": "Богатырева Мари Львовна",
+   "url": "/staff/psychiatrists/bogatyreva-mary-lvovna/",
+   "sections": [
+    "Психиатр"
+   ]
+  },
+  {
+   "name": "Богатырева Мари Львовна",
    "url": "/staff/sexologists/bogatyreva-mari-lvovna/",
    "sections": [
     "Сексолог"
@@ -51,20 +58,6 @@
    ]
   },
   {
-   "name": "Богатырева Мари Львовна",
-   "url": "/staff/psychiatrists/bogatyreva-mary-lvovna/",
-   "sections": [
-    "Психиатр"
-   ]
-  },
-  {
-   "name": "Вентерева Анжелика Михайловна",
-   "url": "/staff/dietolog/ventereva-anzhelika-mikhaylovna-2/",
-   "sections": [
-    "Диетолог"
-   ]
-  },
-  {
    "name": "Вентерева Анжелика Михайловна",
    "url": "/staff/endocrinologists/ventereva-anzhelika-mikhaylovna/",
    "sections": [
@@ -72,10 +65,10 @@
    ]
   },
   {
-   "name": "Данилов Владислав Олегович",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/danilov-geronto/",
+   "name": "Вентерева Анжелика Михайловна",
+   "url": "/staff/dietolog/ventereva-anzhelika-mikhaylovna-2/",
    "sections": [
-    "Психиатр для пожилых"
+    "Диетолог"
    ]
   },
   {
@@ -93,15 +86,15 @@
    ]
   },
   {
-   "name": "Елова Анастасия Сергеевна",
-   "url": "/staff/psychiatrists/elova-anastasiya-sergeevna/",
+   "name": "Данилов Владислав Олегович",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/danilov-geronto/",
    "sections": [
-    "Психиатр"
+    "Психиатр для пожилых"
    ]
   },
   {
-   "name": "Ефремов Антон Анатольевич",
-   "url": "/staff/psychiatrists/efremov-anton-anatolevich-psychiatrist/",
+   "name": "Елова Анастасия Сергеевна",
+   "url": "/staff/psychiatrists/elova-anastasiya-sergeevna/",
    "sections": [
     "Психиатр"
    ]
@@ -114,8 +107,8 @@
    ]
   },
   {
-   "name": "Иванова Юлия Александровна",
-   "url": "/staff/psychiatrists/ivanova/",
+   "name": "Ефремов Антон Анатольевич",
+   "url": "/staff/psychiatrists/efremov-anton-anatolevich-psychiatrist/",
    "sections": [
     "Психиатр"
    ]
@@ -128,6 +121,13 @@
    ]
   },
   {
+   "name": "Иванова Юлия Александровна",
+   "url": "/staff/psychiatrists/ivanova/",
+   "sections": [
+    "Психиатр"
+   ]
+  },
+  {
    "name": "Иманкулиева Карина Исаевна",
    "url": "/staff/psychiatrists/imankulieva-karina-isaevna/",
    "sections": [
@@ -136,16 +136,16 @@
   },
   {
    "name": "Иманкулиева Карина Исаевна",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/imankulieva-karina-isaevna-geronto/",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/imankulieva-karina-isaevna-pod/",
    "sections": [
-    "Психиатр для пожилых"
+    "Детский и подростковый психиатр"
    ]
   },
   {
    "name": "Иманкулиева Карина Исаевна",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/imankulieva-karina-isaevna-pod/",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/imankulieva-karina-isaevna-geronto/",
    "sections": [
-    "Детский и подростковый психиатр"
+    "Психиатр для пожилых"
    ]
   },
   {
@@ -178,16 +178,16 @@
   },
   {
    "name": "Кассаева Полина Андреевна",
-   "url": "/staff/psychotherapists/kassaeva22/",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/kassaeva-polina6917/",
    "sections": [
-    "Психотерапевт"
+    "Детский и подростковый психиатр"
    ]
   },
   {
    "name": "Кассаева Полина Андреевна",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/kassaeva-polina6917/",
+   "url": "/staff/psychotherapists/kassaeva22/",
    "sections": [
-    "Детский и подростковый психиатр"
+    "Психотерапевт"
    ]
   },
   {
@@ -199,21 +199,14 @@
   },
   {
    "name": "Кузьмина Мария Дмитриевна",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/kuzmina-mariya-dmitrievna-geronto/",
-   "sections": [
-    "Психиатр для пожилых"
-   ]
-  },
-  {
-   "name": "Кузьмина Мария Дмитриевна",
    "url": "/staff/psychiatrists/kuzmina-mariya-dmitrievna/",
    "sections": [
     "Психиатр"
    ]
   },
   {
-   "name": "Лаврова Елизавета Олеговна",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/lavrova-elizaveta--olegovna-geronto/",
+   "name": "Кузьмина Мария Дмитриевна",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/kuzmina-mariya-dmitrievna-geronto/",
    "sections": [
     "Психиатр для пожилых"
    ]
@@ -226,10 +219,10 @@
    ]
   },
   {
-   "name": "Магомедова Аминат Гасбуллаевна",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/magomedova-aminat-gasbullaevna/",
+   "name": "Лаврова Елизавета Олеговна",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/lavrova-elizaveta--olegovna-geronto/",
    "sections": [
-    "Детский и подростковый психиатр"
+    "Психиатр для пожилых"
    ]
   },
   {
@@ -237,6 +230,13 @@
    "url": "/staff/psychiatrists/magomedova-aminat-gasbullaevna-psychiatrist/",
    "sections": [
     "Психиатр"
+   ]
+  },
+  {
+   "name": "Магомедова Аминат Гасбуллаевна",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/magomedova-aminat-gasbullaevna/",
+   "sections": [
+    "Детский и подростковый психиатр"
    ]
   },
   {
@@ -318,16 +318,16 @@
   },
   {
    "name": "Палешева Елена Валерьевна",
-   "url": "/staff/psychiatrists/palesheva/",
+   "url": "/staff/psychotherapists/palesheva-elena2/",
    "sections": [
-    "Психиатр"
+    "Психотерапевт"
    ]
   },
   {
    "name": "Палешева Елена Валерьевна",
-   "url": "/staff/psychotherapists/palesheva-elena2/",
+   "url": "/staff/psychiatrists/palesheva/",
    "sections": [
-    "Психотерапевт"
+    "Психиатр"
    ]
   },
   {
@@ -353,6 +353,13 @@
   },
   {
    "name": "Сивакова Софья Дмитриевна",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/sivakova-sofya-dmitrievna-detsky/",
+   "sections": [
+    "Детский и подростковый психиатр"
+   ]
+  },
+  {
+   "name": "Сивакова Софья Дмитриевна",
    "url": "/staff/psikhiatry-dlya-pozhilykh/sivakova-sofya-dmitrievna-geronto/",
    "sections": [
     "Психиатр для пожилых"
@@ -366,10 +373,10 @@
    ]
   },
   {
-   "name": "Сивакова Софья Дмитриевна",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/sivakova-sofya-dmitrievna-detsky/",
+   "name": "Смирнова Анастасия Сергеевна",
+   "url": "/staff/psychotherapists/smirnova-anastasiya-sergeevna-psy/",
    "sections": [
-    "Детский и подростковый психиатр"
+    "Психотерапевт"
    ]
   },
   {
@@ -381,13 +388,6 @@
   },
   {
    "name": "Смирнова Анастасия Сергеевна",
-   "url": "/staff/psychotherapists/smirnova-anastasiya-sergeevna-psy/",
-   "sections": [
-    "Психотерапевт"
-   ]
-  },
-  {
-   "name": "Смирнова Анастасия Сергеевна",
    "url": "/staff/psikhiatry-dlya-pozhilykh/smirnova-anastasiya-sergeevna-geronto/",
    "sections": [
     "Психиатр для пожилых"
@@ -395,16 +395,16 @@
   },
   {
    "name": "Сорокина Арина Андреевна",
-   "url": "/staff/psychiatrists/kulinich/",
+   "url": "/staff/psychotherapists/kulinich-arina/",
    "sections": [
-    "Психиатр"
+    "Психотерапевт"
    ]
   },
   {
    "name": "Сорокина Арина Андреевна",
-   "url": "/staff/psychotherapists/kulinich-arina/",
+   "url": "/staff/psychiatrists/kulinich/",
    "sections": [
-    "Психотерапевт"
+    "Психиатр"
    ]
   },
   {
@@ -507,16 +507,9 @@
   },
   {
    "name": "Холодков Иван Сергеевич",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/kholodkov-ivan-sergeevich-geronto/",
+   "url": "/staff/psychotherapists/kholodkov-ivan-sergeevich-phy/",
    "sections": [
-    "Психиатр для пожилых"
-   ]
-  },
-  {
-   "name": "Холодков Иван Сергеевич",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/kholodkov-ivan-sergeevich-podrostkovy/",
-   "sections": [
-    "Детский и подростковый психиатр"
+    "Психотерапевт"
    ]
   },
   {
@@ -528,9 +521,16 @@
   },
   {
    "name": "Холодков Иван Сергеевич",
-   "url": "/staff/psychotherapists/kholodkov-ivan-sergeevich-phy/",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/kholodkov-ivan-sergeevich-geronto/",
    "sections": [
-    "Психотерапевт"
+    "Психиатр для пожилых"
+   ]
+  },
+  {
+   "name": "Холодков Иван Сергеевич",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/kholodkov-ivan-sergeevich-podrostkovy/",
+   "sections": [
+    "Детский и подростковый психиатр"
    ]
   },
   {
@@ -549,20 +549,6 @@
   },
   {
    "name": "Черников Виктор Максимович",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/chernikov-viktor-maksimovich-geronto/",
-   "sections": [
-    "Психиатр для пожилых"
-   ]
-  },
-  {
-   "name": "Черников Виктор Максимович",
-   "url": "/staff/psychiatrists/chernikov-viktor-maksimovich/",
-   "sections": [
-    "Психиатр"
-   ]
-  },
-  {
-   "name": "Черников Виктор Максимович",
    "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/chernikov-viktor-maksimovich-detskyy/",
    "sections": [
     "Детский и подростковый психиатр"
@@ -573,6 +559,20 @@
    "url": "/staff/psychotherapists/chernikov-viktor-maksimovich-2/",
    "sections": [
     "Психотерапевт"
+   ]
+  },
+  {
+   "name": "Черников Виктор Максимович",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/chernikov-viktor-maksimovich-geronto/",
+   "sections": [
+    "Психиатр для пожилых"
+   ]
+  },
+  {
+   "name": "Черников Виктор Максимович",
+   "url": "/staff/psychiatrists/chernikov-viktor-maksimovich/",
+   "sections": [
+    "Психиатр"
    ]
   },
   {
@@ -598,13 +598,6 @@
   },
   {
    "name": "Штеренгарц Семён Наумович",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/shterengarts-semyen-naumovich-pod/",
-   "sections": [
-    "Детский и подростковый психиатр"
-   ]
-  },
-  {
-   "name": "Штеренгарц Семён Наумович",
    "url": "/staff/psychiatrists/shterengarts-semyen-naumovich/",
    "sections": [
     "Психиатр"
@@ -618,10 +611,10 @@
    ]
   },
   {
-   "name": "Шугуров Илья Сергеевич",
-   "url": "/staff/psikhiatry-dlya-pozhilykh/shugurov-geronto/",
+   "name": "Штеренгарц Семён Наумович",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/shterengarts-semyen-naumovich-pod/",
    "sections": [
-    "Психиатр для пожилых"
+    "Детский и подростковый психиатр"
    ]
   },
   {
@@ -629,6 +622,13 @@
    "url": "/staff/psychiatrists/shugurov/",
    "sections": [
     "Психиатр"
+   ]
+  },
+  {
+   "name": "Шугуров Илья Сергеевич",
+   "url": "/staff/psikhiatry-dlya-pozhilykh/shugurov-geronto/",
+   "sections": [
+    "Психиатр для пожилых"
    ]
   },
   {
@@ -640,16 +640,16 @@
   },
   {
    "name": "Ямбаева Альбина Маратовна",
-   "url": "/staff/psychiatrists/yambaeva/",
+   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/yambaeva5339/",
    "sections": [
-    "Психиатр"
+    "Детский и подростковый психиатр"
    ]
   },
   {
    "name": "Ямбаева Альбина Маратовна",
-   "url": "/staff/detskiy-i-podrostkovyy-psikhiatr/yambaeva5339/",
+   "url": "/staff/psychiatrists/yambaeva/",
    "sections": [
-    "Детский и подростковый психиатр"
+    "Психиатр"
    ]
   },
   {
