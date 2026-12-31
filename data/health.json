@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-31 00:18",
+ "checked_at": "2026-12-31 09:11",
  "sites": [
   {
    "domain": "empathycenter.ru",
-   "status": 200,
-   "ms": 1617,
+   "status": 502,
+   "ms": 15249,
    "error": null,
    "ssl": {
     "until": "2027-01-10",
@@ -19,7 +19,7 @@
   {
    "domain": "psychiatrist-online.ru",
    "status": 200,
-   "ms": 1278,
+   "ms": 2117,
    "error": null,
    "ssl": {
     "until": "2027-01-27",
@@ -34,7 +34,7 @@
   {
    "domain": "empathy-center.ru",
    "status": 200,
-   "ms": 1568,
+   "ms": 2298,
    "error": null,
    "ssl": {
     "until": "2027-01-30",
@@ -50,45 +50,45 @@
  "pages": [
   {
    "path": "/",
-   "status": 200,
-   "ms": 1568
+   "status": 502,
+   "ms": 14808
   },
   {
    "path": "/staff/psychiatrists/",
-   "status": 200,
-   "ms": 1946
+   "status": 502,
+   "ms": 14848
   },
   {
    "path": "/price/",
-   "status": 200,
-   "ms": 1537
+   "status": 502,
+   "ms": 14846
   },
   {
    "path": "/contacts/",
-   "status": 200,
-   "ms": 1038
+   "status": 502,
+   "ms": 14848
   }
  ],
  "redirects": [
   {
    "path": "/staff/psychiatrists/boyko/",
-   "status": 301,
-   "to": "https://empathycenter.ru/staff/psychiatrists/"
+   "status": 502,
+   "to": null
   },
   {
    "path": "/price/psychiatrist/boyko/",
-   "status": 301,
-   "to": "https://empathycenter.ru/staff/psychiatrists/"
+   "status": 502,
+   "to": null
   },
   {
    "path": "/price/psychiatrist/boyko/boyko-psihiatr-pervichnyy/",
-   "status": 301,
-   "to": "https://empathycenter.ru/staff/psychiatrists/"
+   "status": 502,
+   "to": null
   },
   {
    "path": "/price/psychiatrist/boyko/info-boyko-psihiatr-pervichnyy/",
-   "status": 301,
-   "to": "https://empathycenter.ru/staff/psychiatrists/"
+   "status": 502,
+   "to": null
   },
   {
    "path": "/price/psychiatrist/boyko/boyko-psihiatr-bolnichnyy/",
